@@ -1,0 +1,40 @@
+# --- Identity ---
+id: "283b4042-3703-43f4-8c50-3f9faed02d5a"
+name: "github-mcp-reference"
+display_name: "GitHub MCP Reference"
+description: "Canonical reference bundle for the GitHub MCP service definition — use as the basis for skrpts that interact with GitHub via MCP."
+version: "1.0.0"
+engine: ">=0.1.0"
+
+# --- Attribution ---
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+
+licence: "MIT"
+repository: "https://github.com/skrpts/github-mcp-reference"
+
+# --- Discovery (Hub) ---
+category: "shared"
+tags:
+  - "github"
+  - "mcp"
+  - "version-control"
+
+# --- Security & Access ---
+requires:
+  services: []
+  permissions:
+    - "network:github.com"
+  data_handling: []
+
+# --- Contents ---
+contents:
+  skills: 0
+  prompts: 0
+  workflows: 0
+  services: 1
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
