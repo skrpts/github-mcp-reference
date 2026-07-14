@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "283b4042-3703-43f4-8c50-3f9faed02d5a"
+id: "a371fae7-7c14-4f94-a1b9-fb47cf8086d7"
 name: "github-mcp-reference"
 display_name: "GitHub MCP Reference"
-description: "Canonical reference bundle for the GitHub MCP service definition — use as the basis for skrpts that interact with GitHub via MCP."
-version: "1.0.0"
+description: "Thin reference bundle that dep-references the canonical github-mcp service (_shared/github-mcp) — import it to see how skrpts declare the GitHub MCP service."
+version: "1.0.1"
 engine: ">=0.1.0"
 
 # --- Attribution ---
@@ -29,12 +29,32 @@ requires:
   data_handling: []
 
 # --- Contents ---
+dependencies:
+  - id: "f4c0bfa9-5588-4590-ab27-ca696bcd959f"
+    name: "github-mcp"
+    version: 1.0.0
+    checksum: "sha256:705e6376b99589c5d34916f5559068517c25c9e5151461212fada3039ff7c5e4"
+
 contents:
   skills: 0
   prompts: 0
   workflows: 0
-  services: 1
+  services: 0
   sources: 0
   documents: 0
   assets: 0
-  total: 1
+  total: 0
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-14T11:53:21.440Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: []
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/github-mcp-reference/security"
